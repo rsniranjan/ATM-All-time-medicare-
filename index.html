@@ -1,0 +1,1656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>ATM Medicare</title>
+
+<!-- Bootstrap -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+rel="stylesheet">
+
+<!-- Google Font -->
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<!-- Custom CSS -->
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<!-- ===========================================
+NAVBAR
+=========================================== -->
+
+<nav class="navbar navbar-expand-lg navbar-dark shadow-lg">
+
+<div class="container-fluid">
+
+<a class="navbar-brand fw-bold"
+href="#">
+
+<i class="bi bi-hospital-fill"></i>
+
+ATM Medicare
+
+</a>
+
+<div class="ms-auto d-flex gap-2">
+
+<button
+id="languageBtn"
+class="btn btn-light">
+
+<i class="bi bi-translate"></i>
+
+Language
+
+</button>
+
+<button
+id="voiceBtn"
+class="btn btn-warning">
+
+<i class="bi bi-volume-up-fill"></i>
+
+Voice
+
+</button>
+
+<button
+id="helpBtn"
+class="btn btn-success">
+
+<i class="bi bi-question-circle-fill"></i>
+
+Help
+
+</button>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- ===========================================
+PROGRESS BAR
+=========================================== -->
+
+<div class="container-fluid py-3 bg-white shadow-sm">
+
+<div class="container">
+
+<div class="progress progress-main">
+
+<div
+id="progressBar"
+class="progress-bar progress-bar-striped progress-bar-animated"
+
+style="width:12.5%;">
+
+Step 1 of 8
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ===========================================
+STEP 1
+WELCOME
+=========================================== -->
+
+<section
+id="step1"
+class="page-section">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h1>
+
+Welcome to
+
+<span class="text-primary">
+
+ATM Medicare
+
+</span>
+
+</h1>
+
+<p class="lead mt-4">
+
+AI Powered Smart Medicine Dispensing System
+
+</p>
+
+<p>
+
+Insert your doctor's prescription, verify your medicines,
+make payment securely, and collect your medicines automatically.
+
+</p>
+
+<div class="mt-5">
+
+<button
+id="startBtn"
+class="btn btn-primary btn-lg px-5 py-3">
+
+Start ATM Medicare
+
+<i class="bi bi-arrow-right-circle-fill ms-2"></i>
+
+</button>
+
+</div>
+
+</div>
+
+<div class="col-lg-6">
+
+<div class="atm-card">
+
+<div class="screen">
+
+<div class="screen-header">
+
+<i class="bi bi-hospital-fill"></i>
+
+ATM Medicare
+
+</div>
+
+<div class="screen-body">
+
+<i class="bi bi-capsule-pill display-1 text-primary"></i>
+
+<h3 class="mt-4">
+
+Smart Medicine Dispensing
+
+</h3>
+
+<p>
+
+Touch Screen Enabled
+
+</p>
+
+<div class="status-light"></div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================================
+STEP 2
+PHONE NUMBER
+=========================================== -->
+
+<section
+id="step2"
+class="page-section d-none">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h1>
+
+Enter Mobile Number
+
+</h1>
+
+<p>
+
+Enter the phone number linked with your medical records.
+
+</p>
+
+</div>
+
+<div class="phone-card">
+
+<div class="phone-display">
+
+<div class="country-code">
+
++91
+
+</div>
+
+<input
+type="text"
+id="phoneNumber"
+maxlength="10"
+placeholder="Enter 10-digit mobile number"
+readonly>
+
+</div>
+
+<div class="keypad">
+
+<button class="key-btn">1</button>
+<button class="key-btn">2</button>
+<button class="key-btn">3</button>
+
+<button class="key-btn">4</button>
+<button class="key-btn">5</button>
+<button class="key-btn">6</button>
+
+<button class="key-btn">7</button>
+<button class="key-btn">8</button>
+<button class="key-btn">9</button>
+
+<button class="clear-btn">
+
+Clear
+
+</button>
+
+<button class="key-btn">0</button>
+
+<button class="delete-btn">
+
+<i class="bi bi-backspace-fill"></i>
+
+</button>
+
+</div>
+
+<div class="navigation-buttons">
+
+<button
+id="backToHome"
+class="btn btn-outline-secondary btn-lg">
+
+<i class="bi bi-arrow-left"></i>
+
+Back
+
+</button>
+
+<button
+id="continuePrescription"
+class="btn btn-primary btn-lg">
+
+Continue
+
+<i class="bi bi-arrow-right"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================================
+STEP 3
+PRESCRIPTION UPLOAD
+=========================================== -->
+
+<section
+id="step3"
+class="page-section d-none">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-lg-10">
+
+<div class="upload-card">
+
+<div class="text-center mb-5">
+
+<i class="bi bi-file-earmark-medical-fill upload-icon"></i>
+
+<h2 class="mt-4">
+
+Upload Doctor's Prescription
+
+</h2>
+
+<p>
+
+Upload or scan a valid doctor's prescription to continue.
+
+</p>
+
+</div>
+
+<div class="upload-area"
+id="uploadArea">
+
+<i class="bi bi-cloud-arrow-up display-2 text-primary"></i>
+
+<h4 class="mt-4">
+
+Drag & Drop Prescription Here
+
+</h4>
+
+<p>
+
+or
+
+</p>
+
+<input
+type="file"
+id="prescriptionFile"
+accept=".pdf,.jpg,.jpeg,.png"
+hidden>
+
+<button
+id="uploadBtn"
+class="btn btn-primary btn-lg mt-3">
+
+<i class="bi bi-upload"></i>
+
+Choose File
+
+</button>
+
+<button
+id="scanBtn"
+class="btn btn-success btn-lg mt-3 ms-3">
+
+<i class="bi bi-camera-fill"></i>
+
+Scan Prescription
+
+</button>
+
+</div>
+
+<div
+id="filePreview"
+class="file-preview mt-4 d-none">
+
+<div class="card shadow">
+
+<div class="card-body">
+
+<h5>
+
+Selected Prescription
+
+</h5>
+
+<p id="fileName">
+
+No file selected
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="navigation-buttons mt-5">
+
+<button
+id="backToPhone"
+class="btn btn-outline-secondary btn-lg">
+
+<i class="bi bi-arrow-left"></i>
+
+Back
+
+</button>
+
+<button
+id="continueVerification"
+class="btn btn-primary btn-lg">
+
+Continue
+
+<i class="bi bi-arrow-right"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================================
+STEP 4
+AI VERIFICATION
+=========================================== -->
+
+<section
+id="step4"
+class="page-section d-none">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-lg-10">
+
+<div class="verification-card">
+
+<div class="text-center">
+
+<div class="ai-circle">
+
+<i class="bi bi-cpu-fill display-3 text-primary"></i>
+
+</div>
+
+<h2 class="mt-4">
+
+AI Prescription Verification
+
+</h2>
+
+<p>
+
+ATM Medicare AI is analyzing your prescription.
+
+</p>
+
+</div>
+
+<div class="verification-timeline mt-5">
+
+<div class="verify-item">
+
+<div class="verify-icon">
+
+<i class="bi bi-person-badge-fill"></i>
+
+</div>
+
+<div>
+
+<h5>
+
+Doctor Registration
+
+</h5>
+
+<small>
+
+Checking doctor's medical registration...
+
+</small>
+
+</div>
+
+</div>
+
+<div class="verify-item">
+
+<div class="verify-icon">
+
+<i class="bi bi-file-earmark-medical-fill"></i>
+
+</div>
+
+<div>
+
+<h5>
+
+Prescription Validation
+
+</h5>
+
+<small>
+
+Reading prescription details...
+
+</small>
+
+</div>
+
+</div>
+
+<div class="verify-item">
+
+<div class="verify-icon">
+
+<i class="bi bi-capsule"></i>
+
+</div>
+
+<div>
+
+<h5>
+
+Medicine Availability
+
+</h5>
+
+<small>
+
+Checking stock availability...
+
+</small>
+
+</div>
+
+</div>
+
+<div class="verify-item">
+
+<div class="verify-icon">
+
+<i class="bi bi-calendar-check-fill"></i>
+
+</div>
+
+<div>
+
+<h5>
+
+Expiry Verification
+
+</h5>
+
+<small>
+
+Checking medicine expiry dates...
+
+</small>
+
+</div>
+
+</div>
+
+<div class="verify-item">
+
+<div class="verify-icon">
+
+<i class="bi bi-shield-check"></i>
+
+</div>
+
+<div>
+
+<h5>
+
+Safety Validation
+
+</h5>
+
+<small>
+
+Performing safety and dosage check...
+
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="mt-5">
+
+<div class="progress verification-progress">
+
+<div
+id="verificationProgress"
+class="progress-bar progress-bar-striped progress-bar-animated bg-success"
+style="width:0%;">
+
+0%
+
+</div>
+
+</div>
+
+</div>
+
+<div class="text-center mt-4">
+
+<h4 id="verificationStatus">
+
+Waiting to Start Verification...
+
+</h4>
+
+</div>
+
+<div class="navigation-buttons mt-5">
+
+<button
+id="backToPrescription"
+class="btn btn-outline-secondary btn-lg">
+
+<i class="bi bi-arrow-left"></i>
+
+Back
+
+</button>
+
+<button
+id="continueSummary"
+class="btn btn-success btn-lg">
+
+View Medicine Summary
+
+<i class="bi bi-arrow-right"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================================
+STEP 5
+MEDICINE SUMMARY
+=========================================== -->
+
+<section
+id="step5"
+class="page-section d-none">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-xl-11">
+
+<div class="summary-card">
+
+<div class="text-center mb-5">
+
+<i class="bi bi-capsule-pill display-1 text-success"></i>
+
+<h2 class="mt-3">
+
+Medicine Summary
+
+</h2>
+
+<p>
+
+Please verify your medicines before proceeding to payment.
+
+</p>
+
+</div>
+
+<div class="table-responsive">
+
+<table class="table table-hover table-bordered align-middle">
+
+<thead class="table-primary">
+
+<tr>
+
+<th>#</th>
+
+<th>Medicine</th>
+
+<th>Strength</th>
+
+<th>Dosage</th>
+
+<th>Days</th>
+
+<th>Quantity</th>
+
+<th>Price</th>
+
+</tr>
+
+</thead>
+
+<tbody id="medicineTable">
+
+<tr>
+
+<td>1</td>
+
+<td>Paracetamol</td>
+
+<td>500 mg</td>
+
+<td>1 Tablet</td>
+
+<td>5</td>
+
+<td>10</td>
+
+<td>₹50</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>Amoxicillin</td>
+
+<td>250 mg</td>
+
+<td>1 Capsule</td>
+
+<td>7</td>
+
+<td>14</td>
+
+<td>₹224</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>Vitamin C</td>
+
+<td>500 mg</td>
+
+<td>1 Tablet</td>
+
+<td>10</td>
+
+<td>10</td>
+
+<td>₹210</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="row mt-5">
+
+<div class="col-md-4">
+
+<div class="summary-box">
+
+<h5>Total Medicines</h5>
+
+<h2>3</h2>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="summary-box">
+
+<h5>Total Quantity</h5>
+
+<h2>34</h2>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="summary-box bg-success text-white">
+
+<h5>Total Amount</h5>
+
+<h2>₹484</h2>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="schedule-card mt-5">
+
+<h4>
+
+<i class="bi bi-clock-history"></i>
+
+Medicine Schedule
+
+</h4>
+
+<ul class="list-group mt-3">
+
+<li class="list-group-item">
+
+🌞 Morning – Paracetamol + Vitamin C
+
+</li>
+
+<li class="list-group-item">
+
+🌤 Afternoon – Amoxicillin
+
+</li>
+
+<li class="list-group-item">
+
+🌙 Night – Paracetamol + Amoxicillin
+
+</li>
+
+</ul>
+
+</div>
+
+<div class="navigation-buttons mt-5">
+
+<button
+id="backToVerification"
+class="btn btn-outline-secondary btn-lg">
+
+<i class="bi bi-arrow-left"></i>
+
+Back
+
+</button>
+
+<button
+id="continuePayment"
+class="btn btn-primary btn-lg">
+
+Proceed to Payment
+
+<i class="bi bi-arrow-right"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================================
+STEP 6
+PAYMENT
+=========================================== -->
+
+<section
+id="step6"
+class="page-section d-none">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-xl-11">
+
+<div class="payment-card">
+
+<div class="text-center mb-5">
+
+<i class="bi bi-credit-card-2-front-fill display-1 text-primary"></i>
+
+<h2 class="mt-3">
+
+Select Payment Method
+
+</h2>
+
+<p>
+
+Choose one of the secure payment methods below.
+
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-3">
+
+<button
+class="payment-option"
+id="upiBtn">
+
+<i class="bi bi-phone display-3"></i>
+
+<h4 class="mt-3">
+
+UPI
+
+</h4>
+
+<p>
+
+Google Pay<br>
+
+PhonePe<br>
+
+Paytm
+
+</p>
+
+</button>
+
+</div>
+
+<div class="col-lg-3">
+
+<button
+class="payment-option"
+id="cardBtn">
+
+<i class="bi bi-credit-card display-3"></i>
+
+<h4 class="mt-3">
+
+Card
+
+</h4>
+
+<p>
+
+Visa<br>
+
+MasterCard<br>
+
+RuPay
+
+</p>
+
+</button>
+
+</div>
+
+<div class="col-lg-3">
+
+<button
+class="payment-option"
+id="cashBtn">
+
+<i class="bi bi-cash-stack display-3"></i>
+
+<h4 class="mt-3">
+
+Cash
+
+</h4>
+
+<p>
+
+Cash Deposit
+
+</p>
+
+</button>
+
+</div>
+
+<div class="col-lg-3">
+
+<button
+class="payment-option"
+id="bankBtn">
+
+<i class="bi bi-bank display-3"></i>
+
+<h4 class="mt-3">
+
+Net Banking
+
+</h4>
+
+<p>
+
+Online Banking
+
+</p>
+
+</button>
+
+</div>
+
+</div>
+
+<div class="payment-total mt-5">
+
+<div class="row align-items-center">
+
+<div class="col-md-6">
+
+<h4>
+
+Total Payable
+
+</h4>
+
+</div>
+
+<div class="col-md-6 text-end">
+
+<h1 class="text-success">
+
+₹484
+
+</h1>
+
+</div>
+
+</div>
+
+</div>
+
+<div
+id="paymentStatus"
+class="alert alert-info mt-4 text-center">
+
+Please select a payment method.
+
+</div>
+
+<div class="navigation-buttons mt-5">
+
+<button
+id="backToSummary"
+class="btn btn-outline-secondary btn-lg">
+
+<i class="bi bi-arrow-left"></i>
+
+Back
+
+</button>
+
+<button
+id="continueDispensing"
+class="btn btn-success btn-lg">
+
+Complete Payment
+
+<i class="bi bi-shield-check"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================================
+STEP 7
+MEDICINE DISPENSING
+=========================================== -->
+
+<section
+id="step7"
+class="page-section d-none">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-lg-10">
+
+<div class="dispense-card">
+
+<div class="text-center">
+
+<div class="robot-circle">
+
+<i class="bi bi-robot display-1 text-primary"></i>
+
+</div>
+
+<h2 class="mt-4">
+
+Robotic Medicine Dispensing
+
+</h2>
+
+<p>
+
+Please wait while the robotic arm collects and packs your medicines.
+
+</p>
+
+</div>
+
+<div class="progress mt-5">
+
+<div
+id="dispenseProgress"
+class="progress-bar progress-bar-striped progress-bar-animated bg-success"
+style="width:0%;">
+
+0%
+
+</div>
+
+</div>
+
+<div
+id="dispenseMessage"
+class="alert alert-primary text-center mt-4">
+
+Initializing robotic dispensing system...
+
+</div>
+
+<div class="dispense-status mt-5">
+
+<div class="row text-center">
+
+<div class="col-md-3">
+
+<i class="bi bi-search display-6 text-primary"></i>
+
+<h6>Locate</h6>
+
+</div>
+
+<div class="col-md-3">
+
+<i class="bi bi-box-seam display-6 text-success"></i>
+
+<h6>Pick</h6>
+
+</div>
+
+<div class="col-md-3">
+
+<i class="bi bi-bag-check display-6 text-warning"></i>
+
+<h6>Pack</h6>
+
+</div>
+
+<div class="col-md-3">
+
+<i class="bi bi-check-circle display-6 text-info"></i>
+
+<h6>Ready</h6>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="navigation-buttons mt-5">
+
+<button
+id="backToPayment"
+class="btn btn-outline-secondary btn-lg">
+
+<i class="bi bi-arrow-left"></i>
+
+Back
+
+</button>
+
+<button
+id="continueSuccess"
+class="btn btn-success btn-lg">
+
+Finish
+
+<i class="bi bi-check-circle-fill"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================================
+STEP 8
+SUCCESS
+=========================================== -->
+
+<section
+id="step8"
+class="page-section d-none">
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-lg-9">
+
+<div class="success-card text-center">
+
+<i class="bi bi-check-circle-fill display-1 text-success"></i>
+
+<h1 class="mt-4">
+
+Transaction Successful
+
+</h1>
+
+<p class="lead">
+
+Thank you for using ATM Medicare.
+
+</p>
+
+<div class="receipt-card mt-5">
+
+<h3>
+
+Receipt Summary
+
+</h3>
+
+<hr>
+
+<div class="row">
+
+<div class="col-6 text-start">
+
+Transaction ID
+
+</div>
+
+<div class="col-6 text-end">
+
+ATM20260001
+
+</div>
+
+<div class="col-6 text-start">
+
+Phone Number
+
+</div>
+
+<div
+class="col-6 text-end"
+id="receiptPhone">
+
++91 XXXXXXXXXX
+
+</div>
+
+<div class="col-6 text-start">
+
+Medicines
+
+</div>
+
+<div class="col-6 text-end">
+
+3 Items
+
+</div>
+
+<div class="col-6 text-start">
+
+Payment
+
+</div>
+
+<div
+class="col-6 text-end"
+id="receiptPayment">
+
+UPI
+
+</div>
+
+<div class="col-6 text-start">
+
+Amount
+
+</div>
+
+<div class="col-6 text-end">
+
+₹484
+
+</div>
+
+</div>
+
+</div>
+
+<div class="mt-5 d-flex justify-content-center gap-3 flex-wrap">
+
+<button
+id="downloadReceipt"
+class="btn btn-primary btn-lg">
+
+<i class="bi bi-download"></i>
+
+Download Receipt
+
+</button>
+
+<button
+id="printReceipt"
+class="btn btn-info btn-lg">
+
+<i class="bi bi-printer"></i>
+
+Print Receipt
+
+</button>
+
+<button
+id="newTransaction"
+class="btn btn-success btn-lg">
+
+<i class="bi bi-arrow-repeat"></i>
+
+New Transaction
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================================
+LANGUAGE MODAL
+=========================================== -->
+
+<div
+class="modal fade"
+id="languageModal"
+tabindex="-1">
+
+<div class="modal-dialog modal-dialog-centered">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">
+
+Choose Language
+
+</h5>
+
+<button
+type="button"
+class="btn-close"
+data-bs-dismiss="modal">
+
+</button>
+
+</div>
+
+<div class="modal-body">
+
+<div class="d-grid gap-3">
+
+<button id="englishBtn" class="btn btn-outline-primary">🇬🇧 English</button>
+
+<button id="kannadaBtn" class="btn btn-outline-success">🇮🇳 ಕನ್ನಡ</button>
+
+<button id="hindiBtn" class="btn btn-outline-warning">🇮🇳 हिन्दी</button>
+
+<button id="tamilBtn" class="btn btn-outline-danger">🇮🇳 தமிழ்</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ===========================================
+HELP MODAL
+=========================================== -->
+
+<div
+class="modal fade"
+id="helpModal"
+tabindex="-1">
+
+<div class="modal-dialog modal-lg modal-dialog-centered">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">
+
+How to Use ATM Medicare
+
+</h5>
+
+<button
+type="button"
+class="btn-close"
+data-bs-dismiss="modal">
+
+</button>
+
+</div>
+
+<div class="modal-body">
+
+<ol class="fs-5">
+
+<li>Enter your mobile number.</li>
+
+<li>Upload or scan your prescription.</li>
+
+<li>Wait while AI verifies your prescription.</li>
+
+<li>Review your medicine summary.</li>
+
+<li>Select a payment method.</li>
+
+<li>Complete payment securely.</li>
+
+<li>Collect medicines and receipt.</li>
+
+</ol>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ===========================================
+LOADING SCREEN
+=========================================== -->
+
+<div
+id="loadingScreen"
+class="loading-screen d-none">
+
+<div class="text-center">
+
+<div
+class="spinner-border text-primary"
+style="width:5rem;height:5rem;">
+
+</div>
+
+<h3 class="mt-4">
+
+Processing...
+
+</h3>
+
+<p>
+
+Please wait...
+
+</p>
+
+</div>
+
+</div>
+
+<!-- ===========================================
+FOOTER
+=========================================== -->
+
+<footer class="footer">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-6">
+
+<h4>
+
+<i class="bi bi-hospital-fill"></i>
+
+ATM Medicare
+
+</h4>
+
+<p>
+
+AI Powered Smart Medicine Dispensing System
+
+</p>
+
+</div>
+
+<div class="col-md-6 text-md-end">
+
+<p>
+
+Prototype Version 5.0
+
+</p>
+
+<p>
+
+Designed by R S Niranjan
+
+</p>
+
+<p>
+
+© 2026 ATM Medicare. All Rights Reserved.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
